@@ -1,0 +1,20 @@
+{
+  "name": "landing-builder",
+  "private": true,
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "dev:landing": "turbo dev --filter=@landing/web",
+    "dev:builder": "turbo dev --filter=@landing/builder",
+    "dev:all": "turbo dev --parallel"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0",
+    "typescript": "^5.3.0"
+  },
+  "packageManager": "pnpm@8.15.0",
+  "engines": {
+    "node": ">=18"
+  }
+}
